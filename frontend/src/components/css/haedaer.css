@@ -1,14 +1,16 @@
 .app-header {
-  padding: 16px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: calc(12px + env(safe-area-inset-top)) 16px 12px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  background: rgba(255, 255, 255, 0.03);
   backdrop-filter: blur(8px);
 }
 
 .app-header__title {
   margin: 0;
-  font-size: 18px;
+  font-size: 17px;
   font-weight: 700;
   letter-spacing: 0.2px;
-  color: #e6eaf2;
+  color: #0b1220;
 }

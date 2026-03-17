@@ -1,0 +1,34 @@
+/* Global baseline styles (mobile-first, app-like) */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  color: #0b1220;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans KR",
+    "Apple SD Gothic Neo", "Malgun Gothic", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Desktop에서도 '모바일 화면'처럼 가운데 고정 */
+#root {
+  min-height: 100svh;
+  display: flex;
+  justify-content: center;
+}
+
+/* 모바일 기준 뷰포트 폭(기기마다 달라서 max만 제한) */
+#root > * {
+  width: 100%;
+  max-width: 430px;
+}
